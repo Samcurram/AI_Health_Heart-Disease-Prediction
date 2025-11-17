@@ -1,4 +1,3 @@
-
 🩺 AI Health Analyst: Predicting Heart Disease Risk
 
  - Classification Modeling
@@ -73,7 +72,7 @@ Key Strength
 
 Logistic Regression
 
-82% - 87%
+ accuracy(82% - 87%)
 
 High Precision and Recall for medical classification after normalization, indicating reliability in predicting heart disease presence.
 
